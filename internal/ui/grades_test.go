@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"lazycanvas/internal/canvas"
+	"github.com/fariadepaula/lazycanvas/internal/canvas"
 )
 
 func ptr[T any](v T) *T { return &v }

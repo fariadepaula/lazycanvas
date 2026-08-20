@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"os"
 
-	"lazycanvas/internal/config"
-	"lazycanvas/internal/ui"
+	"github.com/fariadepaula/lazycanvas/internal/config"
+	"github.com/fariadepaula/lazycanvas/internal/ui"
 )
 
 func main() {

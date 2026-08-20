@@ -3,7 +3,7 @@ package ui
 import (
 	"testing"
 
-	"lazycanvas/internal/canvas"
+	"github.com/fariadepaula/lazycanvas/internal/canvas"
 
 	"github.com/jesseduffield/gocui"
 )

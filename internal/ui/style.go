@@ -5,7 +5,7 @@ import (
 	"strings"
 	"time"
 
-	"lazycanvas/internal/canvas"
+	"github.com/fariadepaula/lazycanvas/internal/canvas"
 )
 
 // ANSI SGR codes — gocui's views parse these out of written content, so a

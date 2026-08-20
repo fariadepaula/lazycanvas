@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"time"
 
-	"lazycanvas/internal/cache"
-	"lazycanvas/internal/canvas"
+	"github.com/fariadepaula/lazycanvas/internal/cache"
+	"github.com/fariadepaula/lazycanvas/internal/canvas"
 
 	"github.com/jesseduffield/gocui"
 )

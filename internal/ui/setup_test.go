@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"lazycanvas/internal/config"
+	"github.com/fariadepaula/lazycanvas/internal/config"
 
 	"github.com/jesseduffield/gocui"
 )
